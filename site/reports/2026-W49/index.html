@@ -1236,14 +1236,14 @@ footer {
           <strong>企业身份进入发布版本</strong>
           <span class="status ok">应用交付</span>
         </div>
-        <p>v0.2.29 发布 SCIM 与企业 OIDC 登录；所有权交接进入实现，Actions 有效率回落至 89.7%。</p>
+        <p>v0.2.29 发布 SCIM 与企业 OIDC 登录；所有权交接进入实现，Actions 有效率回落至 89.2%。</p>
       </div>
     </div>
     <div class="metrics" aria-label="四项核心指标">
       <div class="metric"><strong>5,524</strong><span>Stars · 较上次观测 +22；当前可见新增 33，不代表净增长</span></div>
       <div class="metric"><strong>12 / 20</strong><span>Issue 新增 / 关闭 · 开放 23</span></div>
       <div class="metric"><strong>39 / 42</strong><span>PR 新增 / 合并 · 开放 9</span></div>
-      <div class="metric"><strong>89.7%</strong><span>Actions 有效成功率 · 681 / 759</span></div>
+      <div class="metric"><strong>89.2%</strong><span>Actions 有效成功率 · 838 / 939</span></div>
     </div>
   </header>
 
@@ -1284,7 +1284,7 @@ footer {
 </div>
     </div>
   </div>
-  <p class="section-lead">开放 Issue 23 个、PR 9 个；Actions 失败 78 次，另有启动失败 36 次。风险：后端测试 39 次为首要收敛项，所有权交接变更尚未进入应用版本。</p>
+  <p class="section-lead">开放 Issue 23 个、PR 9 个；Actions 失败 101 次，另有启动失败 36 次。风险：后端测试 49 次为首要收敛项，所有权交接变更尚未进入应用版本。</p>
 </section>
       <section class="report-section" data-module="feature-iterations">
   <h2>二、功能迭代信息</h2>
@@ -1306,56 +1306,56 @@ footer {
   </ul>
 </section>
       <section class="report-section" data-module="next-actions"><div class="next-actions">
-  <h2>下周关注</h2><ol><li>收敛后端测试 39 次失败与 Migration Preflight 启动失败 36 次，明确根因与修复责任人。</li><li>推进所有权交接 2a/2b 的实现与验收，确认发布开关与回滚边界。</li><li>跟进 #1176 服务器依赖安全升级需求，确认受影响部署与升级顺序。</li></ol>
+  <h2>下周关注</h2><ol><li>收敛后端测试 49 次失败与 Migration Preflight 启动失败 36 次，明确根因与修复责任人。</li><li>推进所有权交接 2a/2b 的实现与验收，确认发布开关与回滚边界。</li><li>跟进 #1176 服务器依赖安全升级需求，确认受影响部署与升级顺序。</li></ol>
 </div></section>
     </div>
 
     <div class="tab-panel" id="panel-health" role="tabpanel" tabindex="0" aria-labelledby="tab-health" data-panel="health" hidden>
-<section class="report-section" data-module="health-summary"><h2>项目健康状态</h2><div class="health-grid"><article class="health-card"><div class="top"><span class="name">工程稳定性</span><span class="status warn">失败需收敛</span></div><div class="health-metric">89.7% <small>有效成功率</small></div><p>成功 681、失败 78、启动失败 36。</p><div class="detail">共 1000 条运行记录，后端测试失败 39 次、PR Tests 22 次。</div></article><article class="health-card"><div class="top"><span class="name">安全流水线</span><span class="status warn">存在失败</span></div><div class="health-metric">120 / 2 <small>成功 / 失败</small></div><p>Security：失败 2、跳过 29。</p><div class="detail">执行结果不反映漏洞数量。</div></article><article class="health-card"><div class="top"><span class="name">自动化运营</span><span class="status ok">核心任务运行</span></div><div class="health-metric">24 <small>队列重评成功</small></div><p>Issue Triage 成功 9。</p><div class="detail">另有 57 次按条件跳过。</div></article><article class="health-card"><div class="top"><span class="name">版本交付</span><span class="status ok">应用版本更新</span></div><div class="health-metric">1 / 0 / 0 <small>应用 / CLI / DSH GitHub Release</small></div><p>应用 v0.2.29（11-28 17:08）。</p><div class="detail">CLI npm 0.3.1、DSH npm 0.7.0 本期未更新。</div></article><article class="health-card"><div class="top"><span class="name">Issue 治理</span><span class="status ok">关闭多于新增</span></div><div class="health-metric">-8 <small>事件净流入</small></div><p>新增 12、关闭 20；开放 23。</p><div class="detail">12 个标记为 triage/needs-info。</div></article><article class="health-card"><div class="top"><span class="name">PR 治理</span><span class="status ok">存量下降</span></div><div class="health-metric">-3 <small>事件净流入</small></div><p>新增 39、合并 42；开放 9。</p><div class="detail">开放项包含 1 个草稿；本期 1 个 PR 关闭未合并。</div></article></div></section>
+<section class="report-section" data-module="health-summary"><h2>项目健康状态</h2><div class="health-grid"><article class="health-card"><div class="top"><span class="name">工程稳定性</span><span class="status warn">失败需收敛</span></div><div class="health-metric">89.2% <small>有效成功率</small></div><p>成功 838、失败 101、启动失败 36。</p><div class="detail">共 1219 条运行记录，后端测试失败 49 次、PR Tests 28 次。</div></article><article class="health-card"><div class="top"><span class="name">安全流水线</span><span class="status warn">存在失败</span></div><div class="health-metric">155 / 2 <small>成功 / 失败</small></div><p>Security：失败 2、跳过 29。</p><div class="detail">执行结果不反映漏洞数量。</div></article><article class="health-card"><div class="top"><span class="name">自动化运营</span><span class="status ok">核心任务运行</span></div><div class="health-metric">28 <small>队列重评成功</small></div><p>Issue Triage 成功 12。</p><div class="detail">另有 72 次按条件跳过。</div></article><article class="health-card"><div class="top"><span class="name">版本交付</span><span class="status ok">应用版本更新</span></div><div class="health-metric">1 / 0 / 0 <small>应用 / CLI / DSH GitHub Release</small></div><p>应用 v0.2.29（11-28 17:08）。</p><div class="detail">CLI npm 0.3.1、DSH npm 0.7.0 本期未更新。</div></article><article class="health-card"><div class="top"><span class="name">Issue 治理</span><span class="status ok">关闭多于新增</span></div><div class="health-metric">-8 <small>事件净流入</small></div><p>新增 12、关闭 20；开放 23。</p><div class="detail">12 个标记为 triage/needs-info。</div></article><article class="health-card"><div class="top"><span class="name">PR 治理</span><span class="status ok">存量下降</span></div><div class="health-metric">-3 <small>事件净流入</small></div><p>新增 39、合并 42；开放 9。</p><div class="detail">开放项包含 1 个草稿；本期 1 个 PR 关闭未合并。</div></article></div></section>
 <section class="report-section" data-module="workflow-execution">
   <h2>CI 与自动化执行</h2>
-  <p class="section-lead">共 1000 条运行记录；有效成功率 89.72%（681 / 759）。启动失败 36 次单列，不计入有效成功率分母。</p>
-  <div class="chart-box" data-module="actions-outcome-chart"><h3>Actions 结果构成</h3><div class="segbar" role="img" aria-label="Actions 共 1000 条：成功 681；失败 78；等待授权 0；运行中 0；启动失败 36；跳过 160；取消 45">
-<span class="seg-success" style="width:68.100000%"></span>
-<span class="seg-failure" style="width:7.800000%"></span>
+  <p class="section-lead">共 1219 条运行记录；有效成功率 89.24%（838 / 939）。启动失败 36 次单列，不计入有效成功率分母。</p>
+  <div class="chart-box" data-module="actions-outcome-chart"><h3>Actions 结果构成</h3><div class="segbar" role="img" aria-label="Actions 共 1219 条：成功 838；失败 101；等待授权 0；运行中 0；启动失败 36；跳过 177；取消 67">
+<span class="seg-success" style="width:68.744873%"></span>
+<span class="seg-failure" style="width:8.285480%"></span>
 <span class="seg-auth" style="width:0.000000%"></span>
 <span class="seg-running" style="background:var(--blue);width:0.000000%"></span>
-<span class="seg-startup" style="background:var(--orange);width:3.600000%"></span>
-<span class="seg-skipped" style="width:16.000000%"></span>
-<span class="seg-cancelled" style="width:4.500000%"></span>
+<span class="seg-startup" style="background:var(--orange);width:2.953240%"></span>
+<span class="seg-skipped" style="width:14.520098%"></span>
+<span class="seg-cancelled" style="width:5.496308%"></span>
 </div>
 <div class="chart-legend">
-<span><i class="seg-success" style=""></i>成功 <b>681</b></span>
-<span><i class="seg-failure" style=""></i>失败 <b>78</b></span>
+<span><i class="seg-success" style=""></i>成功 <b>838</b></span>
+<span><i class="seg-failure" style=""></i>失败 <b>101</b></span>
 <span><i class="seg-auth" style=""></i>等待授权 <b>0</b></span>
 <span><i class="seg-running" style="background:var(--blue);"></i>运行中 <b>0</b></span>
 <span><i class="seg-startup" style="background:var(--orange);"></i>启动失败 <b>36</b></span>
-<span><i class="seg-skipped" style=""></i>跳过 <b>160</b></span>
-<span><i class="seg-cancelled" style=""></i>取消 <b>45</b></span>
+<span><i class="seg-skipped" style=""></i>跳过 <b>177</b></span>
+<span><i class="seg-cancelled" style=""></i>取消 <b>67</b></span>
 </div><p class="chart-note">有效成功率仅按成功和失败记录计算；启动失败、等待授权、运行中、跳过及取消单列。</p></div>
   <details><summary>工作流执行明细</summary><div class="table-wrap"><table><caption class="sr-only">工作流结果逐项核对</caption><thead><tr><th>工作流</th><th>记录数</th><th>成功</th><th>失败</th><th>其他结果</th></tr></thead><tbody>
-<tr><td>Migration Preflight</td><td>206</td><td>158</td><td>0</td><td>启动失败 36；取消 12</td></tr>
-<tr><td>Security</td><td>151</td><td>120</td><td>2</td><td>跳过 29</td></tr>
-<tr><td>PR Tests</td><td>118</td><td>51</td><td>22</td><td>取消 16；跳过 29</td></tr>
-<tr><td>backend-tests</td><td>109</td><td>69</td><td>39</td><td>取消 1</td></tr>
-<tr><td>PR E2E Tests</td><td>99</td><td>55</td><td>9</td><td>取消 8；跳过 27</td></tr>
-<tr><td>RISC-V Images</td><td>87</td><td>86</td><td>1</td><td>—</td></tr>
-<tr><td>Issue Triage</td><td>66</td><td>9</td><td>0</td><td>跳过 57</td></tr>
-<tr><td>Agent Workflow</td><td>37</td><td>37</td><td>0</td><td>—</td></tr>
-<tr><td>Issue Backlog Rescore</td><td>24</td><td>24</td><td>0</td><td>—</td></tr>
-<tr><td>PR Scripts</td><td>23</td><td>23</td><td>0</td><td>—</td></tr>
-<tr><td>Check DSH Plugin</td><td>21</td><td>11</td><td>2</td><td>取消 8</td></tr>
-<tr><td>PR CLI</td><td>20</td><td>19</td><td>1</td><td>—</td></tr>
-<tr><td>Claim Issue Reward</td><td>18</td><td>0</td><td>0</td><td>跳过 18</td></tr>
-<tr><td>Watch DSH Compatibility</td><td>6</td><td>6</td><td>0</td><td>—</td></tr>
-<tr><td>Deploy Docs</td><td>5</td><td>5</td><td>0</td><td>—</td></tr>
+<tr><td>Migration Preflight</td><td>247</td><td>196</td><td>0</td><td>取消 15；启动失败 36</td></tr>
+<tr><td>Security</td><td>186</td><td>155</td><td>2</td><td>跳过 29</td></tr>
+<tr><td>PR Tests</td><td>143</td><td>62</td><td>28</td><td>取消 24；跳过 29</td></tr>
+<tr><td>backend-tests</td><td>134</td><td>84</td><td>49</td><td>取消 1</td></tr>
+<tr><td>PR E2E Tests</td><td>123</td><td>72</td><td>13</td><td>取消 11；跳过 27</td></tr>
+<tr><td>RISC-V Images</td><td>111</td><td>108</td><td>3</td><td>—</td></tr>
+<tr><td>Issue Triage</td><td>84</td><td>12</td><td>0</td><td>跳过 72</td></tr>
+<tr><td>Agent Workflow</td><td>38</td><td>38</td><td>0</td><td>—</td></tr>
+<tr><td>Check DSH Plugin</td><td>32</td><td>13</td><td>3</td><td>取消 16</td></tr>
+<tr><td>Issue Backlog Rescore</td><td>28</td><td>28</td><td>0</td><td>—</td></tr>
+<tr><td>PR Scripts</td><td>28</td><td>28</td><td>0</td><td>—</td></tr>
+<tr><td>PR CLI</td><td>22</td><td>21</td><td>1</td><td>—</td></tr>
+<tr><td>Claim Issue Reward</td><td>20</td><td>0</td><td>0</td><td>跳过 20</td></tr>
+<tr><td>Watch DSH Compatibility</td><td>7</td><td>7</td><td>0</td><td>—</td></tr>
+<tr><td>Deploy Docs</td><td>6</td><td>6</td><td>0</td><td>—</td></tr>
 <tr><td>Python Examples</td><td>4</td><td>3</td><td>1</td><td>—</td></tr>
-<tr><td>PR Helm Chart</td><td>1</td><td>1</td><td>0</td><td>—</td></tr>
-<tr><td>Statistic Member Reward</td><td>1</td><td>1</td><td>0</td><td>—</td></tr>
 <tr><td>Publish Helm Chart</td><td>1</td><td>1</td><td>0</td><td>—</td></tr>
 <tr><td>DeepWiki Documentation Crawler</td><td>1</td><td>0</td><td>1</td><td>—</td></tr>
 <tr><td>Publish Images</td><td>1</td><td>1</td><td>0</td><td>—</td></tr>
 <tr><td>AI Release Notes</td><td>1</td><td>1</td><td>0</td><td>—</td></tr>
+<tr><td>Statistic Member Reward</td><td>1</td><td>1</td><td>0</td><td>—</td></tr>
+<tr><td>PR Helm Chart</td><td>1</td><td>1</td><td>0</td><td>—</td></tr>
 </tbody></table></div></details>
 </section>
 <section class="report-section" data-module="release-delivery">
