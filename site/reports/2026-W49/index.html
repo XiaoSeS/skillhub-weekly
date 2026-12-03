@@ -1499,11 +1499,12 @@ footer {
       <p class="panel-intro">时间边界、数据来源、公式与缺失项。</p>
       <section class="report-section" data-module="metric-definitions"><h2>统计口径</h2><ul class="method-list">
 <li><strong>统计边界</strong><span><code>[2026-11-27T00:00:00+08:00, 2026-12-03T23:38:53+08:00)</code>（Asia/Shanghai）；统计时点与边界终点相同。</span></li>
-<li><strong>边界衔接</strong><span>上一期按周四工作结束时点结束于 2026-11-26 19:41:49；本期按周五 00:00 边界开始，2026-11-26 19:41—24:00 的事件未计入任何一期。</span></li>
+<li><strong>边界衔接</strong><span>上一期统计截至 2026-11-26 19:41:49；本期按周五 00:00 边界开始，2026-11-26 19:41—24:00 的事件未计入任何一期。</span></li>
 <li><strong>Issue 与 PR</strong><span>Issue 按 created_at、closed_at，PR 按 created_at、merged_at、closed_at 过滤；仅统计目标为 main 的 PR，关闭未合并单列。</span></li>
 <li><strong>Actions</strong><span>按 created_at 纳入；有效成功率 = success / (success + failure)，启动失败、等待授权、运行中、跳过及取消单列。</span></li>
 <li><strong>Stars 证据</strong><span>当前 5,524（2026-12-03 23:38）；上期于 2026-11-26 19:41 观测 5,502，较上次观测 +22。认证查询完整 Stargazer 清单 5,524 条与库存一致；本期当前可见新增 33，新增与取消并存，不代表净增长。</span></li>
 <li><strong>npm 下载</strong><span>CLI 1,361 次、DSH 568 次，覆盖 2026-11-27 至 2026-12-02 六个完整 UTC 日；与本期完整统计范围分别标明。</span></li>
+<li><strong>版本收录</strong><span>功能行引用 v0.2.29 Release 收录的 PR；#1138/#1146 与 CLI 仓库安装、outdated、健康诊断相关 PR 于上一期合入，本期随版本发布计入。</span></li>
 <li><strong>版本状态</strong><span>GitHub Release 按 published_at，npm 按注册表发布时间；合并、发布与部署状态不可互换。草稿 Release 不计入。</span></li>
 </ul></section>
 <section class="report-section" data-module="source-coverage"><h2>核验记录</h2>
