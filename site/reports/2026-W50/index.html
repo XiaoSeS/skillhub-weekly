@@ -768,6 +768,14 @@ tbody tr:hover {
   background: #8e8984;
 }
 
+.seg-running {
+  background: var(--blue);
+}
+
+.seg-startup {
+  background: var(--orange);
+}
+
 .chart-legend {
   display: flex;
   flex-wrap: wrap;
@@ -1242,7 +1250,7 @@ footer {
     <div class="metrics" aria-label="四项核心指标">
       <div class="metric"><strong>5,568</strong><span>Stars · 较上次观测 +44；当前可见新增 52，不代表净增长</span></div>
       <div class="metric"><strong>5 / 9</strong><span>Issue 新增 / 关闭 · 开放 19</span></div>
-      <div class="metric"><strong>32 / 29</strong><span>PR 新增 / 合并 · 开放 9</span></div>
+      <div class="metric"><strong>30 / 27</strong><span>PR 新增 / 合并 · 开放 9</span></div>
       <div class="metric"><strong>93.7%</strong><span>Actions 有效成功率 · 537 / 573</span></div>
     </div>
   </header>
@@ -1263,19 +1271,19 @@ footer {
       aria-labelledby="tab-overview" data-panel="overview">
       <p class="panel-intro">三分钟总览：仓库、迭代、生态与下周关注。</p>
       <section class="report-section" data-module="repository-summary"><h2>一、仓库关键信息</h2>
-<p class="section-lead">v0.2.30 发布；Issue 净减少、PR 净增加；PR 合并 29 个。</p>
+<p class="section-lead">v0.2.30 发布；Issue 关闭多于新增；PR 合并 27 个。</p>
 <div class="repo-visuals">
   <div class="chart-box" data-module="repository-scale"><h3>规模快照</h3><div class="snapshot-list">
     <div class="snapshot-row"><span class="snapshot-label">Stars</span><strong>5,568</strong><span class="snapshot-change positive">较上次观测 +44（不代表净增长）</span></div>
     <div class="snapshot-row"><span class="snapshot-label">Forks</span><strong>835</strong><span class="snapshot-change positive">较上次观测 +7</span></div>
   </div></div>
   <div class="chart-box" data-module="weekly-collaboration-chart"><h3>协作流转</h3>
-  <div class="bars" role="img" aria-label="Issue 新增 5，关闭 9；PR 新增 32，合并 29，关闭未合并 3">
-<div class="bar-row"><span class="bar-label">Issue 新增</span><div class="bar-track"><span class="bar-fill" style="width:15.62%"></span></div><strong>5</strong></div>
-<div class="bar-row"><span class="bar-label">Issue 关闭</span><div class="bar-track"><span class="bar-fill" style="width:28.12%"></span></div><strong>9</strong></div>
-<div class="bar-row"><span class="bar-label">PR 新增</span><div class="bar-track"><span class="bar-fill" style="width:100.00%"></span></div><strong>32</strong></div>
-<div class="bar-row"><span class="bar-label">PR 合并</span><div class="bar-track"><span class="bar-fill" style="width:90.62%"></span></div><strong>29</strong></div>
-<div class="bar-row"><span class="bar-label">PR 关闭未合并</span><div class="bar-track"><span class="bar-fill" style="width:9.38%"></span></div><strong>3</strong></div>
+  <div class="bars" role="img" aria-label="Issue 新增 5，关闭 9；PR 新增 30，合并 27，关闭未合并 3">
+<div class="bar-row"><span class="bar-label">Issue 新增</span><div class="bar-track"><span class="bar-fill" style="width:16.67%"></span></div><strong>5</strong></div>
+<div class="bar-row"><span class="bar-label">Issue 关闭</span><div class="bar-track"><span class="bar-fill" style="width:30.00%"></span></div><strong>9</strong></div>
+<div class="bar-row"><span class="bar-label">PR 新增</span><div class="bar-track"><span class="bar-fill" style="width:100.00%"></span></div><strong>30</strong></div>
+<div class="bar-row"><span class="bar-label">PR 合并</span><div class="bar-track"><span class="bar-fill" style="width:90.00%"></span></div><strong>27</strong></div>
+<div class="bar-row"><span class="bar-label">PR 关闭未合并</span><div class="bar-track"><span class="bar-fill" style="width:10.00%"></span></div><strong>3</strong></div>
 </div>
   </div>
 </div>
@@ -1283,7 +1291,7 @@ footer {
 </section>
       <section class="report-section" data-module="feature-iterations"><h2>二、功能迭代信息</h2>
 <div class="table-wrap"><table><caption class="sr-only">本期功能交付与合并状态</caption><thead><tr><th>状态</th><th>事项</th><th>本期进展</th><th>依据</th></tr></thead><tbody>
-<tr><td>已发布 · v0.2.30</td><td>技能交接与目录权限</td><td>版本收录团队技能交接、所有权转换记录与精确技能记录选择；本期 SCIM 组同步与目录组授权、首次 OIDC 登录预授权落地。</td><td><a href="https://github.com/iflytek/skillhub/releases/tag/v0.2.30">Release</a> / <a href="https://github.com/iflytek/skillhub/pull/1198">#1198</a> / <a href="https://github.com/iflytek/skillhub/pull/1204">#1204</a></td></tr><tr><td>已合入 main</td><td>企业登录扩展</td><td>新增组织 LDAP/AD 与 CAS 登录、域名验证与企业登录发现；员工加入团队命名空间、企业入职工作台及未确认快照过期处理。</td><td><a href="https://github.com/iflytek/skillhub/pull/1213">#1213</a> / <a href="https://github.com/iflytek/skillhub/pull/1216">#1216</a> / <a href="https://github.com/iflytek/skillhub/pull/1221">#1221</a> / <a href="https://github.com/iflytek/skillhub/pull/1207">#1207</a> / <a href="https://github.com/iflytek/skillhub/pull/1210">#1210</a> / <a href="https://github.com/iflytek/skillhub/pull/1211">#1211</a></td></tr><tr><td>已合入 main</td><td>部署与质量</td><td>技能概览字数上限可配置并透传到部署配置；升级 Dependabot 标记的 Web 依赖；补 API Token 读取公共标签的回归测试。</td><td><a href="https://github.com/iflytek/skillhub/pull/1206">#1206</a> / <a href="https://github.com/iflytek/skillhub/pull/1203">#1203</a> / <a href="https://github.com/iflytek/skillhub/pull/1143">#1143</a></td></tr><tr><td>已合入 main</td><td>文档与需求收敛</td><td>补充双语来源可追溯提取指南、收口产品发现漂移审查；关闭 #955 自动加入命名空间、#871 LDAP、#456 CAS 等长期需求。</td><td><a href="https://github.com/iflytek/skillhub/pull/1184">#1184</a> / <a href="https://github.com/iflytek/skillhub/pull/1202">#1202</a> / <a href="https://github.com/iflytek/skillhub/issues/955">#955</a></td></tr><tr><td>版本边界</td><td>破坏性变更</td><td>v0.2.30 收紧技能版本号字符规则；ClawHub 兼容的删除/恢复请求改为返回 501，集成方需改用 SkillHub 管理接口。</td><td><a href="https://github.com/iflytek/skillhub/releases/tag/v0.2.30">Release</a></td></tr>
+<tr><td>已发布 · v0.2.30</td><td>技能交接与目录权限</td><td>版本收录团队技能交接、所有权转换记录与精确技能记录选择；本期 SCIM 组同步与目录组授权、首次 OIDC 登录预授权落地。</td><td><a href="https://github.com/iflytek/skillhub/releases/tag/v0.2.30">Release</a> / <a href="https://github.com/iflytek/skillhub/pull/1198">#1198</a> / <a href="https://github.com/iflytek/skillhub/pull/1204">#1204</a></td></tr><tr><td>已合入 main</td><td>企业登录扩展</td><td>新增组织 LDAP/AD 与 CAS 登录、域名验证与企业登录发现；员工加入团队命名空间、企业入职工作台及未确认快照过期处理。</td><td><a href="https://github.com/iflytek/skillhub/pull/1213">#1213</a> / <a href="https://github.com/iflytek/skillhub/pull/1216">#1216</a> / <a href="https://github.com/iflytek/skillhub/pull/1221">#1221</a> / <a href="https://github.com/iflytek/skillhub/pull/1207">#1207</a> / <a href="https://github.com/iflytek/skillhub/pull/1210">#1210</a> / <a href="https://github.com/iflytek/skillhub/pull/1211">#1211</a></td></tr><tr><td>已合入 main · 含于 v0.2.30</td><td>部署与质量</td><td>技能概览字数上限可配置并透传到部署配置；升级 Dependabot 标记的 Web 依赖；补 API Token 读取公共标签的回归测试。</td><td><a href="https://github.com/iflytek/skillhub/pull/1206">#1206</a> / <a href="https://github.com/iflytek/skillhub/pull/1203">#1203</a> / <a href="https://github.com/iflytek/skillhub/pull/1143">#1143</a></td></tr><tr><td>已合入 main · 含于 v0.2.30</td><td>文档与需求收敛</td><td>补充双语来源可追溯提取指南、收口产品发现漂移审查；关闭 #955 自动加入命名空间、#871 LDAP、#456 CAS 等长期需求。</td><td><a href="https://github.com/iflytek/skillhub/pull/1184">#1184</a> / <a href="https://github.com/iflytek/skillhub/pull/1202">#1202</a> / <a href="https://github.com/iflytek/skillhub/issues/955">#955</a></td></tr><tr><td>版本边界</td><td>破坏性变更</td><td>v0.2.30 收紧技能版本号字符规则；ClawHub 兼容的删除/恢复请求改为返回 501，集成方需改用 SkillHub 管理接口。</td><td><a href="https://github.com/iflytek/skillhub/releases/tag/v0.2.30">Release</a></td></tr>
 </tbody></table></div></section>
       <section class="report-section" data-module="ecosystem-progress"><h2>三、生态相关进展</h2>
 <div class="ecosystem-signals" role="img" aria-label="本期 Issue/PR 作者 7 人；Forks 835，较上次观测 +7；CLI 下载 1538 次">
@@ -1291,7 +1299,7 @@ footer {
   <div class="ecosystem-signal"><strong>835</strong><span>Forks · 较上次观测 +7</span></div>
   <div class="ecosystem-signal"><strong>1,538</strong><span>CLI 下载 · 12-04—12-10</span></div>
 </div>
-<p class="ecosystem-signal-note">三项信号相互独立，不构成转化漏斗；同期 DSH 下载 643 次，CLI 与 DSH 均覆盖七个完整 UTC 日。</p>
+<p class="ecosystem-signal-note">三项信号相互独立，不构成转化漏斗；同期 DSH 下载 643 次，CLI 与 DSH 均覆盖六个完整 UTC 日（12-10 计数尚未结算）。</p>
 <ul class="ecosystem-list">
   <li><strong>社区贡献</strong><span>来源可追溯提取指南与漂移审查（#1184/#1202）、依赖升级（#1203）由社区贡献者提交并合入。</span></li>
   <li><strong>需求闭环</strong><span>企业 OIDC 自动加入命名空间（#955）、LDAP 登录（#871）、CAS 2.0/3.0（#456）与插件下载误报（#1199）已关闭。</span></li>
@@ -1301,34 +1309,32 @@ footer {
     </div>
 
     <div class="tab-panel" id="panel-health" role="tabpanel" tabindex="0" aria-labelledby="tab-health" data-panel="health" hidden>
-<section class="report-section" data-module="health-summary"><h2>项目健康状态</h2><div class="health-grid"><article class="health-card"><div class="top"><span class="name">工程稳定性</span><span class="status warn">启动失败需收敛</span></div><div class="health-metric">93.7% <small>有效成功率</small></div><p>成功 537、失败 36、启动失败 170。</p><div class="detail">共 904 条运行记录，Migration Preflight 启动失败 170 次。</div></article><article class="health-card"><div class="top"><span class="name">安全流水线</span><span class="status ok">无失败</span></div><div class="health-metric">98 / 0 <small>成功 / 失败</small></div><p>Security：等待授权 2、跳过 30。</p><div class="detail">执行结果不反映漏洞数量。</div></article><article class="health-card"><div class="top"><span class="name">自动化运营</span><span class="status ok">核心任务运行</span></div><div class="health-metric">28 <small>队列重评成功</small></div><p>Issue Triage 成功 6。</p><div class="detail">另有 28 次按条件跳过。</div></article><article class="health-card"><div class="top"><span class="name">版本交付</span><span class="status ok">应用版本更新</span></div><div class="health-metric">1 / 0 / 0 <small>应用 / CLI / DSH GitHub Release</small></div><p>应用 v0.2.30（12 月 4 日 18:37）。</p><div class="detail">CLI npm 0.3.1、DSH npm 0.7.0 本期未更新。</div></article><article class="health-card"><div class="top"><span class="name">Issue 治理</span><span class="status ok">关闭多于新增</span></div><div class="health-metric">-4 <small>事件净流入</small></div><p>新增 5、关闭 9；开放 19。</p><div class="detail">13 个标记为 triage/needs-info。</div></article><article class="health-card"><div class="top"><span class="name">PR 治理</span><span class="status warn">关闭未合并 3 个</span></div><div class="health-metric">+3 <small>事件净流入</small></div><p>新增 32、合并 29；开放 9。</p><div class="detail">关闭未合并：#1181、#894、#437。</div></article></div></section>
+<section class="report-section" data-module="health-summary"><h2>项目健康状态</h2><div class="health-grid"><article class="health-card"><div class="top"><span class="name">工程稳定性</span><span class="status warn">启动失败需收敛</span></div><div class="health-metric">93.7% <small>有效成功率</small></div><p>成功 537、失败 36、启动失败 170。</p><div class="detail">共 904 条运行记录，Migration Preflight 启动失败 170 次。</div></article><article class="health-card"><div class="top"><span class="name">安全流水线</span><span class="status ok">无失败</span></div><div class="health-metric">98 / 0 <small>成功 / 失败</small></div><p>Security：等待授权 2、跳过 30。</p><div class="detail">执行结果不反映漏洞数量。</div></article><article class="health-card"><div class="top"><span class="name">自动化运营</span><span class="status ok">核心任务运行</span></div><div class="health-metric">28 <small>队列重评成功</small></div><p>Issue Triage 成功 6。</p><div class="detail">另有 28 次按条件跳过。</div></article><article class="health-card"><div class="top"><span class="name">版本交付</span><span class="status ok">应用版本更新</span></div><div class="health-metric">1 / 0 / 0 <small>应用 / CLI / DSH GitHub Release</small></div><p>应用 v0.2.30（12 月 4 日 18:37）。</p><div class="detail">CLI npm 0.3.1、DSH npm 0.7.0 本期未更新。</div></article><article class="health-card"><div class="top"><span class="name">Issue 治理</span><span class="status ok">关闭多于新增</span></div><div class="health-metric">-4 <small>事件净变化</small></div><p>新增 5、关闭 9；开放 19。</p><div class="detail">13 个标记为 triage/needs-info。</div></article><article class="health-card"><div class="top"><span class="name">PR 治理</span><span class="status warn">关闭未合并 3 个</span></div><div class="health-metric">+0 <small>事件净变化</small></div><p>新增 30、合并 27；开放 9。</p><div class="detail">关闭未合并：#1181、#894、#437。</div></article></div></section>
 <section class="report-section" data-module="workflow-execution"><h2>CI 与自动化执行</h2>
 <p class="section-lead">共 904 条运行记录；有效成功率 93.72%（537 / 573）。启动失败 170 次单列，不计入分母。</p>
 <div class="chart-box" data-module="actions-outcome-chart"><h3>Actions 结果构成</h3><div class="segbar" role="img" aria-label="Actions 共 904 条：成功 537；失败 36；等待授权 10；运行中 0；启动失败 170；跳过 130；取消 21">
 <span class="seg-success" style="width:59.402655%"></span>
 <span class="seg-failure" style="width:3.982301%"></span>
 <span class="seg-auth" style="width:1.106195%"></span>
-<span class="seg-running" style="background:var(--blue);width:0.000000%"></span>
 <span class="seg-startup" style="background:var(--orange);width:18.805310%"></span>
 <span class="seg-skipped" style="width:14.380531%"></span>
 <span class="seg-cancelled" style="width:2.323009%"></span>
 </div>
 <div class="chart-legend">
-<span><i class="seg-success" style=""></i>成功 <b>537</b></span>
-<span><i class="seg-failure" style=""></i>失败 <b>36</b></span>
-<span><i class="seg-auth" style=""></i>等待授权 <b>10</b></span>
-<span><i class="seg-running" style="background:var(--blue);"></i>运行中 <b>0</b></span>
+<span><i class="seg-success"></i>成功 <b>537</b></span>
+<span><i class="seg-failure"></i>失败 <b>36</b></span>
+<span><i class="seg-auth"></i>等待授权 <b>10</b></span>
 <span><i class="seg-startup" style="background:var(--orange);"></i>启动失败 <b>170</b></span>
-<span><i class="seg-skipped" style=""></i>跳过 <b>130</b></span>
-<span><i class="seg-cancelled" style=""></i>取消 <b>21</b></span>
+<span><i class="seg-skipped"></i>跳过 <b>130</b></span>
+<span><i class="seg-cancelled"></i>取消 <b>21</b></span>
 </div><p class="chart-note">有效成功率仅按成功和失败记录计算；启动失败、等待授权、运行中、跳过及取消单列。</p></div>
 <details><summary>工作流执行明细</summary><div class="table-wrap"><table><caption class="sr-only">工作流结果逐项核对</caption><thead><tr><th>工作流</th><th>记录数</th><th>成功</th><th>失败</th><th>其他结果</th></tr></thead><tbody>
 <tr><td>Migration Preflight</td><td>198</td><td>28</td><td>0</td><td>启动失败 170</td></tr>
-<tr><td>Security</td><td>130</td><td>98</td><td>0</td><td>跳过 30；待授权 2</td></tr>
-<tr><td>PR Tests</td><td>102</td><td>46</td><td>10</td><td>取消 14；跳过 30；待授权 2</td></tr>
-<tr><td>backend-tests</td><td>95</td><td>74</td><td>19</td><td>待授权 2</td></tr>
-<tr><td>PR E2E Tests</td><td>94</td><td>54</td><td>2</td><td>取消 6；跳过 30；待授权 2</td></tr>
-<tr><td>RISC-V Images</td><td>79</td><td>77</td><td>0</td><td>待授权 2</td></tr>
+<tr><td>Security</td><td>130</td><td>98</td><td>0</td><td>跳过 30；等待授权 2</td></tr>
+<tr><td>PR Tests</td><td>102</td><td>46</td><td>10</td><td>取消 14；跳过 30；等待授权 2</td></tr>
+<tr><td>backend-tests</td><td>95</td><td>74</td><td>19</td><td>等待授权 2</td></tr>
+<tr><td>PR E2E Tests</td><td>94</td><td>54</td><td>2</td><td>取消 6；跳过 30；等待授权 2</td></tr>
+<tr><td>RISC-V Images</td><td>79</td><td>77</td><td>0</td><td>等待授权 2</td></tr>
 <tr><td>Agent Workflow</td><td>55</td><td>55</td><td>0</td><td>—</td></tr>
 <tr><td>PR Scripts</td><td>40</td><td>38</td><td>2</td><td>—</td></tr>
 <tr><td>Issue Triage</td><td>35</td><td>6</td><td>0</td><td>跳过 28；取消 1</td></tr>
@@ -1348,12 +1354,12 @@ footer {
 <section class="report-section" data-module="release-delivery"><h2>版本交付</h2>
 <div class="table-wrap"><table><caption class="sr-only">版本发布情况</caption><thead><tr><th>产品</th><th>本期版本</th><th>发布时间（北京时间）</th><th>证据</th></tr></thead><tbody>
 <tr><td>SkillHub</td><td>v0.2.30</td><td>12 月 4 日 18:37</td><td><a href="https://github.com/iflytek/skillhub/releases/tag/v0.2.30">GitHub Release</a></td></tr>
-<tr><td>CLI</td><td>无新版本</td><td>—</td><td>npm 仍为 0.3.1；本期无 cli-* Release</td></tr>
-<tr><td>DSH</td><td>无新版本</td><td>—</td><td>npm 仍为 0.7.0；本期无 dsh-* 标签或 Release</td></tr>
+<tr><td>CLI</td><td>无新版本</td><td>—</td><td>当前 npm 最新 0.3.1（2026-11-04 发布）；本期无 cli-* Release</td></tr>
+<tr><td>DSH</td><td>无新版本</td><td>—</td><td>当前 npm 最新 0.7.0（2026-11-25 发布）；本期无 dsh-* 标签或 Release</td></tr>
 </tbody></table></div>
-<p>v0.2.30 收录技能交接、目录权限与精确记录选择；后续合并事项待下个版本。</p></section></div>
+<p>v0.2.30 收录技能交接、目录权限与精确记录选择；12 月 4 日 18:37 之后合入的企业登录等事项待下个版本。</p></section></div>
     <div class="tab-panel" id="panel-flow" role="tabpanel" tabindex="0" aria-labelledby="tab-flow" data-panel="flow" hidden>
-<section class="report-section" data-module="weekly-flow"><h2>Issue 与 PR 流转</h2><p>Issue 新增 5、关闭 9；PR 新增 32、合并 29、关闭未合并 3（<a href="https://github.com/iflytek/skillhub/pull/1181">#1181</a>、<a href="https://github.com/iflytek/skillhub/pull/894">#894</a>、<a href="https://github.com/iflytek/skillhub/pull/437">#437</a>）。已合并 PR 全部以 main 为目标分支。</p></section>
+<section class="report-section" data-module="weekly-flow"><h2>Issue 与 PR 流转</h2><p>Issue 新增 5、关闭 9；PR 新增 30、合并 27、关闭未合并 3（<a href="https://github.com/iflytek/skillhub/pull/1181">#1181</a>、<a href="https://github.com/iflytek/skillhub/pull/894">#894</a>、<a href="https://github.com/iflytek/skillhub/pull/437">#437</a>）。已合并 PR 全部以 main 为目标分支。</p></section>
 <section class="report-section" data-module="issues-created"><h2>新增 Issue</h2><div class="table-wrap"><table><caption class="sr-only">新增 Issue 完整清单</caption><thead><tr><th>编号</th><th>事项</th><th>作者</th><th>事件时间（北京时间）</th></tr></thead><tbody>
 <tr><td><a href="https://github.com/iflytek/skillhub/issues/1199">#1199</a></td><td>feat(web): fix infinite-query cache shape mismatch causing false &quot;download failed&quot; errors on marketplace skill ZIP downloads</td><td>FenjuFu</td><td>2026-12-04 05:14</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/issues/1208">#1208</a></td><td>[Feature] Add comment interactions (notifications, threaded replies, and moderation) for Skills and Skill Suites</td><td>Herxinsasa</td><td>2026-12-04 15:33</td></tr>
@@ -1394,13 +1400,11 @@ footer {
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1221">#1221</a></td><td>feat(identity): verify organization domains and discover enterprise sign-in by email</td><td>XiaoSeS</td><td>2026-12-09 11:09</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1222">#1222</a></td><td>fix(web): refresh newest skills after publication</td><td>leon-test10</td><td>2026-12-09 11:15</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1223">#1223</a></td><td>feat(auth): add organization SAML 2.0 sign-in</td><td>XiaoSeS</td><td>2026-12-09 15:07</td></tr>
-<tr><td><a href="https://github.com/iflytek/skillhub/pull/1225">#1225</a></td><td>test(deploy): guard the scanner healthcheck tool against the image</td><td>XiaoSeS</td><td>2026-12-09 17:18</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1226">#1226</a></td><td>fix(release): pin the OSS bundle to one tag and gate template drift</td><td>XiaoSeS</td><td>2026-12-10 11:35</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1227">#1227</a></td><td>docs(identity): reconcile R1-B and SCIM acceptance records</td><td>XiaoSeS</td><td>2026-12-10 13:05</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1228">#1228</a></td><td>docs(identity): record login UI exact-SHA checks for 8.7</td><td>XiaoSeS</td><td>2026-12-10 13:58</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1229">#1229</a></td><td>docs(identity): specify organization-scoped Feishu login</td><td>XiaoSeS</td><td>2026-12-10 14:10</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1230">#1230</a></td><td>test(identity): add Feishu reference-service acceptance path</td><td>XiaoSeS</td><td>2026-12-10 14:34</td></tr>
-<tr><td><a href="https://github.com/iflytek/skillhub/pull/1231">#1231</a></td><td>build(server): upgrade the v0.2.30 maintenance line to Spring Boot 4.1</td><td>XiaoSeS</td><td>2026-12-10 14:37</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1232">#1232</a></td><td>feat(auth): add organization Feishu connection model (1/N)</td><td>XiaoSeS</td><td>2026-12-10 14:51</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1233">#1233</a></td><td>fix(security): update minimatch and restrict Feishu fixture redirects</td><td>FenjuFu</td><td>2026-12-10 15:03</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1234">#1234</a></td><td>docs: add the DSH quickstart and Chinese contribution guide</td><td>FenjuFu</td><td>2026-12-10 17:31</td></tr>
@@ -1427,14 +1431,12 @@ footer {
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1218">#1218</a></td><td>fix(deploy): validate organization CAS settings before release</td><td>XiaoSeS</td><td>2026-12-08 18:53</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1219">#1219</a></td><td>feat(identity): 贯通企业登录配置、员工试登与私有 Skill 访问</td><td>XiaoSeS</td><td>2026-12-09 09:39</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1221">#1221</a></td><td>feat(identity): verify organization domains and discover enterprise sign-in by email</td><td>XiaoSeS</td><td>2026-12-09 12:15</td></tr>
-<tr><td><a href="https://github.com/iflytek/skillhub/pull/1225">#1225</a></td><td>test(deploy): guard the scanner healthcheck tool against the image</td><td>XiaoSeS</td><td>2026-12-09 17:54</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1223">#1223</a></td><td>feat(auth): add organization SAML 2.0 sign-in</td><td>XiaoSeS</td><td>2026-12-10 10:25</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1226">#1226</a></td><td>fix(release): pin the OSS bundle to one tag and gate template drift</td><td>XiaoSeS</td><td>2026-12-10 12:32</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1227">#1227</a></td><td>docs(identity): reconcile R1-B and SCIM acceptance records</td><td>XiaoSeS</td><td>2026-12-10 13:55</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1228">#1228</a></td><td>docs(identity): record login UI exact-SHA checks for 8.7</td><td>XiaoSeS</td><td>2026-12-10 14:30</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1229">#1229</a></td><td>docs(identity): specify organization-scoped Feishu login</td><td>XiaoSeS</td><td>2026-12-10 14:34</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1230">#1230</a></td><td>test(identity): add Feishu reference-service acceptance path</td><td>XiaoSeS</td><td>2026-12-10 14:42</td></tr>
-<tr><td><a href="https://github.com/iflytek/skillhub/pull/1231">#1231</a></td><td>build(server): upgrade the v0.2.30 maintenance line to Spring Boot 4.1</td><td>XiaoSeS</td><td>2026-12-10 18:18</td></tr>
 <tr><td><a href="https://github.com/iflytek/skillhub/pull/1215">#1215</a></td><td>Upgrade the backend to Spring Boot 4.1 and integrate Spring AI</td><td>XiaoSeS</td><td>2026-12-10 18:46</td></tr>
 </tbody></table></div></section></div>
 
@@ -1443,11 +1445,12 @@ footer {
       <p class="panel-intro">时间边界、数据来源、公式与缺失项。</p>
       <section class="report-section" data-module="metric-definitions"><h2>统计口径</h2><ul class="method-list">
 <li><strong>统计边界</strong><span><code>[2026-12-04T00:00:00+08:00, 2026-12-11T00:00:00+08:00)</code>（Asia/Shanghai），完整周五至周四周期；统计时点 2026-12-11 08:50。</span></li>
-<li><strong>边界衔接</strong><span>上一期统计截至 2026-12-03 23:38:53；本期按周五 00:00 边界开始，2026-12-03 23:38—24:00 的事件未计入任何一期。</span></li>
-<li><strong>Issue 与 PR</strong><span>Issue 按 created_at、closed_at，PR 按 created_at、merged_at、closed_at 过滤；仅统计目标为 main 的 PR，关闭未合并单列。</span></li>
-<li><strong>Actions</strong><span>按 created_at 并按日分页采集，规避 1000 条查询上限；有效成功率 = success / (success + failure)，启动失败、等待授权、运行中、跳过及取消单列。</span></li>
+<li><strong>边界衔接</strong><span>上一期 Star 观测截至 2026-12-03 23:38:53；本期统计自 2026-12-04 00:00 开始。</span></li>
+<li><strong>Issue 与 PR</strong><span>Issue 按创建时间、关闭时间过滤并排除 PR 条目；PR 按创建时间、合并时间、关闭时间过滤，仅统计目标为 main 的记录，关闭未合并单列。</span></li>
+<li><strong>Actions</strong><span>按创建时间纳入并按 UTC 日分段核对；有效成功率 = success / (success + failure)，启动失败、等待授权、运行中、跳过及取消单列。</span></li>
 <li><strong>Stars 证据</strong><span>当前 5,568（2026-12-11 08:50）；上期于 2026-12-03 23:38 观测 5,524，较上次观测 +44。认证 Stargazer 清单 5,568 条与库存一致；本期可见新增 52，新增与取消并存，不代表净增长。</span></li>
-<li><strong>npm 下载</strong><span>CLI 1,538 次、DSH 643 次，覆盖 2026-12-04 至 2026-12-10 七个完整 UTC 日。</span></li>
+<li><strong>npm 下载</strong><span>CLI 1,538 次、DSH 643 次，覆盖 2026-12-04 至 2026-12-09 六个完整 UTC 日，12-10 计数尚未结算；CLI 当前最新 0.3.1（2026-11-04 发布）、DSH 0.7.0（2026-11-25 发布）。</span></li>
+<li><strong>PR 目标分支</strong><span>PR 流转仅统计目标为 main 的记录；本期 #1225（分支已删除）与 #1231（目标 release/v0.2.30-maintenance）未计入。</span></li>
 <li><strong>版本状态</strong><span>GitHub Release 按 published_at，草稿 Release 不计入；npm 按注册表发布时间；合并、发布与部署状态不可互换。</span></li>
 </ul></section>
 <section class="report-section" data-module="source-coverage"><h2>核验记录</h2>
