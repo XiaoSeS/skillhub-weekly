@@ -1237,9 +1237,9 @@ footer {
 <li><strong>统计边界</strong><span><code>[2026-12-18T00:00:00+08:00, 2026-12-25T00:00:00+08:00)</code>（Asia/Shanghai），周五至周四完整周期；统计时点为 2026-12-25 09:15。</span></li>
 <li><strong>Issue 与 PR</strong><span>Issue 按 created_at/closed_at 精确过滤并排除 PR；PR 按 created_at/merged_at/closed_at 精确过滤，仅统计目标为 main 的记录，关闭未合并单列。</span></li>
 <li><strong>Actions</strong><span>按 created_at 纳入并按 UTC 日分段抓取，去重后过滤；有效成功率 = success / (success + failure) = 194 / (194+24) = 88.99%。启动失败、等待授权、跳过及取消单列。</span></li>
-<li><strong>Stars</strong><span>当前快照 5,613（维护者 12 月 25 日日报截图，09:15）；W51 快照 5,580（12 月 18 日 20:25），因此仅表述为“较上次观测 +33”，不称为周增量。另一次 12 月 30 日认证 Stargazer 清单为 5,632，期间可见新增 47，但检索时点已晚于本期快照，未用于 headline。</span></li>
+<li><strong>Stars</strong><span>当前快照 5,613（维护者 12 月 25 日日报截图，09:15）；W51 快照 5,580（12 月 18 日 20:25），因此仅表述为“较上次观测 +33”，不称为周增量。认证 Stargazer 清单仅作为辅助交叉核验，不覆盖本期快照时点。</span></li>
 <li><strong>Forks</strong><span>当前快照 776（12 月 25 日 09:15）；W51 快照 781（12 月 18 日 20:25），较上次观测 -5；Fork 可被删除或转移，该差值不是周内事件增长。</span></li>
-<li><strong>开放队列</strong><span>开放 Issue 25、PR 8 来自 12 月 25 日日报快照；它们是快照值，不与 12 月 30 日 GitHub API 当前值混用。</span></li>
+<li><strong>开放队列</strong><span>开放 Issue 25、PR 8 来自 12 月 25 日日报快照；它们是快照值，不与后续实时 API 值混用。</span></li>
 <li><strong>版本与下载</strong><span>本期发布 SkillHub v0.2.32（12 月 19 日）；CLI 与 DSH 无新版本，npm 最新分别为 0.3.3 与 0.7.0。npm 下载 CLI 1,566、DSH 677，覆盖 12 月 18—23 六个完整 UTC 日。</span></li>
 <li><strong>时点后进展</strong><span>统计边界之后的 Release、Issue/PR 事件和当前 API 队列不计入 W52 流转；本报告使用的日报快照位于边界之后 9 小时 15 分。</span></li>
 </ul></section><section class="report-section" data-module="source-coverage"><h2>核验记录</h2><div class="table-wrap"><table><caption class="sr-only">Report table</caption><thead><tr><th>项目</th><th>核验方式</th></tr></thead><tbody><tr><td>Issue / PR</td><td>GitHub 认证 API；按 Asia/Shanghai 半开区间转换为 UTC 后逐条过滤；PR 目标分支逐条核对。</td></tr><tr><td>Actions</td><td>按 UTC 日分段获取 303 条运行记录，再按精确边界汇总。</td></tr><tr><td>Stars / Forks / 开放队列</td><td>Stars、Forks 与开放数量采用维护者 12 月 25 日日报快照；认证 Stargazer 清单作为迟到检索的辅助交叉核验。</td></tr><tr><td>版本 / 下载</td><td>GitHub Release、npm 注册表与 npm 下载 API 分别核对。</td></tr></tbody></table></div></section></div>
